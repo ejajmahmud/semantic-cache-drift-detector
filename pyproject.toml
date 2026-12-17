@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-cache-drift-detector"
+version = "0.1.0"
+description = "Monitors embedding-keyed semantic prompt caches for false-positive hits caused by numeric, negation, and version-token drift"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+semantic-cache-drift-detector = "semantic_cache_drift_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["semantic_cache_drift_detector*"]
